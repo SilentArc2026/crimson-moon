@@ -7,8 +7,9 @@ import net.minecraft.registry.RegistryKey;
 import net.minecraft.registry.RegistryKeys;
 import net.minecraft.registry.entry.RegistryEntry;
 import net.minecraft.util.Identifier;
+import net.minecraft.world.gen.YOffset;
 import net.minecraft.world.gen.feature.*;
-import net.minecraft.world.gen.placementmodifier.PlacementModifier;
+import net.minecraft.world.gen.placementmodifier.*;
 
 import java.util.List;
 
@@ -23,6 +24,11 @@ public class ModPlacedFeatures {
     public static final RegistryKey<PlacedFeature> ACIDIC_MUSHROOM_PLACED_KEY = registerKey("acidic_mushroom_placed");
     public static final RegistryKey<PlacedFeature> BLACKENED_MUSHROOM_PLACED_KEY = registerKey("blackened_mushroom_placed");
     public static final RegistryKey<PlacedFeature> CORRUPTED_MUSHROOM_PLACED_KEY = registerKey("corrupted_mushroom_placed");
+
+    public static final RegistryKey<PlacedFeature> TURQITE_GEODE_PLACED_KEY = registerKey("turqite_geode_placed");
+
+    public static final RegistryKey<PlacedFeature> VAMPYRITE_ORE_PLACED_KEY = registerKey("vampyrite_ore_placed");
+
 
     public static void bootstrap(Registerable<PlacedFeature> context) {
         var configuredFeatureRegistryEntryLookup = context.getRegistryLookup(RegistryKeys.CONFIGURED_FEATURE);
@@ -51,6 +57,15 @@ public class ModPlacedFeatures {
         register(context, BLACKENED_MUSHROOM_PLACED_KEY, configuredFeatureRegistryEntryLookup.getOrThrow(ModConfiguredFeatures.BLACKENED_MUSHROOM_KEY),
                 VegetationPlacedFeatures.treeModifiersWithWouldSurvive(
                     PlacedFeatures.createCountExtraModifier(1, 0.1f, 2), ModBlocks.BLACKENED_MUSHROOM));
+
+        register(context, TURQITE_GEODE_PLACED_KEY, configuredFeatureRegistryEntryLookup.getOrThrow(ModConfiguredFeatures.TURQITE_GEODE_KEY),
+                RarityFilterPlacementModifier.of(42), SquarePlacementModifier.of(), HeightRangePlacementModifier.uniform(YOffset.fixed(6),
+                        YOffset.fixed(40)), BiomePlacementModifier.of());
+
+        register(context, VAMPYRITE_ORE_PLACED_KEY, configuredFeatureRegistryEntryLookup.getOrThrow(ModConfiguredFeatures.VAMPYRITE_ORE_KEY),
+                ModOrePlacement.modifiersWithCount(10,
+                        HeightRangePlacementModifier.uniform(YOffset.fixed(-80), YOffset.fixed(80))));
+
     }
 
 

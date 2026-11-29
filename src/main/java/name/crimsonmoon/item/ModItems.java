@@ -220,6 +220,8 @@ public class ModItems {
             new BracerItem(ModArmorMaterials.TURQITE, 3, 3, new FabricItemSettings()));
     public static final Item VAMPYRITE_BRACERS = registerItem("vampyrite_bracers",
             new BracerItem(ModArmorMaterials.VAMPYRITE, 2, 2, new FabricItemSettings()));
+    public static final Item COPPER_BRACERS = registerItem("copper_bracers",
+            new BracerItem(ModArmorMaterials.COPPER, 2, 1, new FabricItemSettings()));
 
     private static Item registerItem(String name, Item item) {
         return Registry.register(Registries.ITEM, new Identifier(CrimsonMoon.MOD_ID, name), item);
@@ -236,6 +238,7 @@ public class ModItems {
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.COMBAT).register(entries -> {
             entries.add(LEATHER_BRACERS);
             entries.add(CHAIN_FISHNETS);
+            entries.add(COPPER_BRACERS);
             entries.add(IRON_BRACERS);
             entries.add(GOLD_BRACERS);
             entries.add(DIAMOND_BRACERS);

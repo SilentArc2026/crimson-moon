@@ -40,6 +40,10 @@
     {
       "id": "crimson-moon:torque_dawg_death",
       "required": false
+    },
+    {
+      "id": "crimson-moon:redhood",
+      "required": false
     }
   ]
 }

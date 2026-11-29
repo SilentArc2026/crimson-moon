@@ -31,7 +31,8 @@ public class ModPaintingVariantTagProvider extends TagProvider<PaintingVariant> 
                 .addOptional(new Identifier(CrimsonMoon.MOD_ID, "the_seven_souls"))
                 .addOptional(new Identifier(CrimsonMoon.MOD_ID, "the_true_hero"))
                 .addOptional(new Identifier(CrimsonMoon.MOD_ID, "the_wither_storm"))
-                .addOptional(new Identifier(CrimsonMoon.MOD_ID, "torque_dawg_death"));
+                .addOptional(new Identifier(CrimsonMoon.MOD_ID, "torque_dawg_death"))
+                .addOptional(new Identifier(CrimsonMoon.MOD_ID, "redhood"));
 
     }
 }

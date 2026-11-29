@@ -2,7 +2,8 @@
   "parent": "minecraft:block/pitcher_plant_bottom",
   "textures": {
     "bottom": "crimson-moon:block/acidic_pitcher_crop_bottom_stage_4",
-    "side": "crimson-moon:block/acidic_pitcher_crop_side",
-    "top": "crimson-moon:block/acidic_pitcher_crop_top"
+    "pitcher_bottom": "crimson-moon:block/acidic_pitcher_crop_bottom",
+    "pitcher_side": "crimson-moon:block/acidic_pitcher_crop_side",
+    "pitcher_top": "crimson-moon:block/acidic_pitcher_crop_top"
   }
 }

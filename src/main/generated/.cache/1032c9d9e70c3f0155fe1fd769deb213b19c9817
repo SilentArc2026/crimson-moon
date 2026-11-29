@@ -1,4 +1,4 @@
-// 1.20.1	2026-11-24T01:59:10.5577106	Crimson Moon/Recipes
+// 1.20.1	2026-11-29T15:10:07.068893	Crimson Moon/Recipes
 d8a1dd6e84134ad46b6efe56df3e22abd2501338 data\crimson-moon\advancements\recipes\building_blocks\charred_planks.json
 f7c4bc6592788a8c291350306868599f53cf2510 data\crimson-moon\recipes\stripped_acidic_wood.json
 de5d6049d6e7dd49e60f69803ec5fb73b5ebe476 data\crimson-moon\advancements\recipes\redstone\acidic_pressure_plate.json
@@ -10,6 +10,7 @@ de5d6049d6e7dd49e60f69803ec5fb73b5ebe476 data\crimson-moon\advancements\recipes\
 e80c81d03637c2684053ef3bf4cfa6939b64450e data\crimson-moon\recipes\stripped_charred_wood.json
 5cf38bc487d0911933a2d9426c1c816cc0531880 data\crimson-moon\advancements\recipes\building_blocks\smooth_black_sandstone_stairs_from_smooth_black_sandstone_stonecutting.json
 75ce367cb764cb89986e50e98882e4189bb644e7 data\crimson-moon\recipes\withered_palm_slab.json
+85e6a0f707dec4b97393910129d11ce299f01f33 data\crimson-moon\recipes\copper_bracers.json
 6775c4cd8e57e0551792044edde5b5da9c33563f data\crimson-moon\advancements\recipes\decorations\withered_palm_fence.json
 bcc54d34d5923abec87fc451ab9b86c1e57974a2 data\crimson-moon\recipes\turqite_axe_.json
 fb2f7396e663fdbba17a8a784ca95a70d5531f51 data\crimson-moon\advancements\recipes\misc\darksteel_spade_.json
@@ -155,6 +156,7 @@ caad4430622cb8954ad4a536000d308ae8101a47 data\crimson-moon\recipes\black_sandsto
 dad6b454f3dc2d4732f450583bb35e425bcfd5e3 data\crimson-moon\recipes\refined_turqite_from_blasting_turqite_crystal.json
 c7b356a4df9fd39e07f35e7c1399989237bc916a data\crimson-moon\advancements\recipes\tools\turqite_hoe_.json
 a5c7c25e1e50bdc6d09768f874939b9b4b234f33 data\crimson-moon\advancements\recipes\building_blocks\chiseled_black_sandstone.json
+d4a5af655d456f75db543e5522dd27ecb9f676bd data\crimson-moon\advancements\recipes\combat\copper_bracers.json
 3f815e9f9914a91ccd095a0a819906bf9accc5aa data\crimson-moon\advancements\recipes\misc\refined_turqite_from_blasting_turqite_crystal.json
 df766cc714fb58df00d35f2c2cfe68b24bd6694a data\crimson-moon\recipes\solarium_chestplate_.json
 7e6c0ddc67f9d8a948ba07743706bf56984d3b19 data\crimson-moon\advancements\recipes\building_blocks\corrupted_stairs.json
@@ -190,8 +192,8 @@ ae3e874a04c13a77c24e8064e60f7a29304400dc data\crimson-moon\recipes\charred_plank
 0b8283d784660c8926d3a2bf7761c47cc82056c1 data\crimson-moon\recipes\acidic_sign.json
 b6ecc7ae7b2e2c82f006662ee5c5551e04b0dc70 data\crimson-moon\recipes\solarium_boots_.json
 2c367eb473a11307b645c4a8cbbc04a039d7ecdd data\crimson-moon\advancements\recipes\tools\turqite_axe_.json
-a7e2013f7d2feef01924c54d94b2f3c26049d01e data\crimson-moon\advancements\recipes\combat\leather_bracers.json
 134ae08fd12ed7c43948113e479bec341955ba74 data\crimson-moon\advancements\recipes\misc\darksteel_trowel_.json
+a7e2013f7d2feef01924c54d94b2f3c26049d01e data\crimson-moon\advancements\recipes\combat\leather_bracers.json
 0c152de4db3bc9ce1bace70218076638112fa83b data\crimson-moon\recipes\solar_star_.json
 e355487d5ff01e187e8b9e0b6c42eea350a4e729 data\crimson-moon\advancements\recipes\building_blocks\cut_black_sandstone_stairs.json
 2cf1dc05da3f8a6e4e5e9d8a096fe56876f68c21 data\crimson-moon\advancements\recipes\redstone\corrupted_button.json

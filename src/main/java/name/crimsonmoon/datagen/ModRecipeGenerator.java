@@ -520,6 +520,7 @@ public class ModRecipeGenerator extends FabricRecipeProvider {
         offerBracerCraftingRecipe(exporter, ModItems.DIAMOND_BRACERS, Items.DIAMOND);
         offerBracerCraftingRecipe(exporter, ModItems.DARKSTEEL_BRACERS, ModItems.DARKSTEEL_INGOT);
         offerBracerCraftingRecipe(exporter, ModItems.VAMPYRITE_BRACERS, ModItems.VAMPYRITE_INGOT);
+        offerBracerCraftingRecipe(exporter, ModItems.COPPER_BRACERS, Items.COPPER_INGOT);
 
         offerStonecuttingRecipe(exporter, RecipeCategory.BUILDING_BLOCKS, ModBlocks.CUT_BLACK_SANDSTONE, ModBlocks.BLACK_SANDSTONE);
         offerStonecuttingRecipe(exporter, RecipeCategory.BUILDING_BLOCKS, ModBlocks.CHISELED_BLACK_SANDSTONE, ModBlocks.BLACK_SANDSTONE);

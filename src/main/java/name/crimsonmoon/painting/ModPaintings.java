@@ -18,6 +18,7 @@ public class ModPaintings {
     public static final PaintingVariant THE_TRUE_HERO = registerPainting("the_true_hero", new PaintingVariant(64, 48));
     public static final PaintingVariant THE_WITHER_STORM = registerPainting("the_wither_storm", new PaintingVariant(48, 64));
     public static final PaintingVariant TORQUE_DAWG_DEATH = registerPainting("torque_dawg_death", new PaintingVariant(64, 48));
+    public static final PaintingVariant REDHOOD = registerPainting("redhood", new PaintingVariant(32, 32));
 
     private static PaintingVariant registerPainting(String name, PaintingVariant paintingVariant) {
 

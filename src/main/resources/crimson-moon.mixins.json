@@ -1,33 +1,38 @@
 {
-	"required": true,
-	"package": "name.crimsonmoon.mixin",
-	"compatibilityLevel": "JAVA_17",
-	"mixins": [
-		"AbstractHorseEntityAccessor",
-		"ArmorEnchantmentTargetMixin",
-		"BeeEntityMixin",
-		"BlockEntityTypeMixin",
-		"ExampleMixin",
-		"FoliagePlacerTypeInvoker",
-		"HangingSignEditScreenMixin",
-		"HorseScreenHandlerMixin",
-		"PigEntityMixin",
-		"PlayerEntityMixin",
-		"PlayerScreenHandlerMixin",
-		"ServerPlayerEntityMixin",
-		"ServerPlayNetworkHandlerMixin",
-		"StriderEntityMixin",
-		"WorldChunkSculkMixin"
-	],
-	"client": [
-		"SaddleFeatureRendererMixin",
-		"client.CreativeInventoryScreenMixin",
-		"client.InventoryScreenMixin"
-	],
-	"injectors": {
-		"defaultRequire": 1
-	},
-	"overwrites": {
-		"requireAnnotations": true
+  "required": true,
+  "package": "name.crimsonmoon.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "AbstractHorseEntityAccessor",
+    "AbstractHorseEntityMixin",
+    "ArmorEnchantmentTargetMixin",
+    "BeeEntityMixin",
+    "BlockEntityTypeMixin",
+    "ExampleMixin",
+    "FoliagePlacerTypeInvoker",
+    "HangingSignEditScreenMixin",
+    "HorseScreenHandlerMixin",
+    "PigEntityMixin",
+    "PlayerEntityMixin",
+    "PlayerScreenHandlerMixin",
+    "SaddleItemMixin",
+    "ServerPlayerEntityMixin",
+    "ServerPlayNetworkHandlerMixin",
+    "StriderEntityMixin",
+    "WorldChunkSculkMixin"
+  ],
+  "client": [
+    "DonkeyEntityRendererMixin",
+    "HorseEntityRendererMixin",
+    "SaddleFeatureRendererMixin",
+    "ZombieHorseEntityRendererMixin",
+    "client.CreativeInventoryScreenMixin",
+    "client.InventoryScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
 	}
 }

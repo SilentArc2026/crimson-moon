@@ -472,64 +472,112 @@ public class ModModelProvider extends FabricModelProvider {
                 TextureKey.TOP, TextureKey.SIDE);
     }
 
+    private static final TextureKey PITCHER_TOP_KEY = TextureKey.of("pitcher_top");
+    private static final TextureKey PITCHER_SIDE_KEY = TextureKey.of("pitcher_side");
+    private static final TextureKey PITCHER_BOTTOM_KEY = TextureKey.of("pitcher_bottom");
+    private static final TextureKey STAGE_1_KEY = TextureKey.of("stage_1");
+    private static final TextureKey STAGE_2_KEY = TextureKey.of("stage_2");
+    private static final TextureKey STAGE_3_BOTTOM_KEY = TextureKey.of("stage_3_bottom");
+    private static final TextureKey STAGE_3_TOP_KEY = TextureKey.of("stage_3_top");
+    private static final TextureKey STAGE_4_BOTTOM_KEY = TextureKey.of("stage_4_bottom");
+    private static final TextureKey STAGE_4_TOP_KEY = TextureKey.of("stage_4_top");
+
+    private static Model createPitcherStageModel(String parent, TextureKey... keys) {
+        return new Model(Optional.of(new Identifier("minecraft", "block/" + parent)), Optional.empty(), keys);
+    }
+
     private void uploadPitcherModels(BlockStateModelGenerator generator) {
-        Identifier bottom0 = new Identifier("crimson-moon", "block/acidic_pitcher_crop_bottom");
-        Identifier bottom1 = new Identifier("crimson-moon", "block/acidic_pitcher_crop_bottom_stage_1");
-        Identifier bottom2 = new Identifier("crimson-moon", "block/acidic_pitcher_crop_bottom_stage_2");
-        Identifier bottom3 = new Identifier("crimson-moon", "block/acidic_pitcher_crop_bottom_stage_3");
-        Identifier bottom4 = new Identifier("crimson-moon", "block/acidic_pitcher_crop_bottom_stage_4");
-
+        Identifier bottomBase = new Identifier("crimson-moon", "block/acidic_pitcher_crop_bottom");
         Identifier topBase = new Identifier("crimson-moon", "block/acidic_pitcher_crop_top");
+        Identifier sideBase = new Identifier("crimson-moon", "block/acidic_pitcher_crop_side");
+
+        Identifier stage1Tex = new Identifier("crimson-moon", "block/acidic_pitcher_crop_stage_1");
+        Identifier stage2Tex = new Identifier("crimson-moon", "block/acidic_pitcher_crop_stage_2");
+
+        Identifier bottom3 = new Identifier("crimson-moon", "block/acidic_pitcher_crop_bottom_stage_3");
         Identifier top3 = new Identifier("crimson-moon", "block/acidic_pitcher_crop_top_stage_3");
+        Identifier bottom4 = new Identifier("crimson-moon", "block/acidic_pitcher_crop_bottom_stage_4");
         Identifier top4 = new Identifier("crimson-moon", "block/acidic_pitcher_crop_top_stage_4");
-        Identifier side = new Identifier("crimson-moon", "block/acidic_pitcher_crop_side");
 
-        // Crop stages 0 - 4
-        createPitcherBottomModel("pitcher_crop_stage_0").upload(
+        // Stage 0
+        createPitcherStageModel("pitcher_crop_bottom_stage_0", PITCHER_BOTTOM_KEY, PITCHER_TOP_KEY, PITCHER_SIDE_KEY).upload(
                 ModelIds.getBlockSubModelId(ModBlocks.ACIDIC_PITCHER_CROP, "_stage_0"),
-                new TextureMap().put(TextureKey.BOTTOM, bottom0).put(TextureKey.TOP, topBase).put(TextureKey.SIDE, side),
+                new TextureMap()
+                        .put(PITCHER_BOTTOM_KEY, bottomBase)
+                        .put(PITCHER_TOP_KEY, topBase)
+                        .put(PITCHER_SIDE_KEY, sideBase),
                 generator.modelCollector);
 
-        createPitcherBottomModel("pitcher_crop_stage_1").upload(
+        // Stage 1
+        createPitcherStageModel("pitcher_crop_bottom_stage_1", STAGE_1_KEY, PITCHER_BOTTOM_KEY, PITCHER_TOP_KEY, PITCHER_SIDE_KEY).upload(
                 ModelIds.getBlockSubModelId(ModBlocks.ACIDIC_PITCHER_CROP, "_stage_1"),
-                new TextureMap().put(TextureKey.BOTTOM, bottom1).put(TextureKey.TOP, topBase).put(TextureKey.SIDE, side),
+                new TextureMap()
+                        .put(STAGE_1_KEY, stage1Tex)
+                        .put(PITCHER_BOTTOM_KEY, bottomBase)
+                        .put(PITCHER_TOP_KEY, topBase)
+                        .put(PITCHER_SIDE_KEY, sideBase),
                 generator.modelCollector);
 
-        createPitcherBottomModel("pitcher_crop_stage_2").upload(
+        // Stage 2
+        createPitcherStageModel("pitcher_crop_bottom_stage_2", STAGE_2_KEY, PITCHER_BOTTOM_KEY, PITCHER_TOP_KEY, PITCHER_SIDE_KEY).upload(
                 ModelIds.getBlockSubModelId(ModBlocks.ACIDIC_PITCHER_CROP, "_stage_2"),
-                new TextureMap().put(TextureKey.BOTTOM, bottom2).put(TextureKey.TOP, topBase).put(TextureKey.SIDE, side),
+                new TextureMap()
+                        .put(STAGE_2_KEY, stage2Tex)
+                        .put(PITCHER_BOTTOM_KEY, bottomBase)
+                        .put(PITCHER_TOP_KEY, topBase)
+                        .put(PITCHER_SIDE_KEY, sideBase),
                 generator.modelCollector);
 
-        createPitcherBottomModel("pitcher_crop_bottom_stage_3").upload(
+        // Stage 3 Bottom & Top
+        createPitcherStageModel("pitcher_crop_bottom_stage_3", STAGE_3_BOTTOM_KEY, PITCHER_BOTTOM_KEY, PITCHER_TOP_KEY, PITCHER_SIDE_KEY).upload(
                 ModelIds.getBlockSubModelId(ModBlocks.ACIDIC_PITCHER_CROP, "_bottom_stage_3"),
-                new TextureMap().put(TextureKey.BOTTOM, bottom3).put(TextureKey.TOP, topBase).put(TextureKey.SIDE, side),
+                new TextureMap()
+                        .put(STAGE_3_BOTTOM_KEY, bottom3)
+                        .put(PITCHER_BOTTOM_KEY, bottomBase)
+                        .put(PITCHER_TOP_KEY, topBase)
+                        .put(PITCHER_SIDE_KEY, sideBase),
                 generator.modelCollector);
 
-        createPitcherTopModel("pitcher_crop_top_stage_3").upload(
+        createPitcherStageModel("pitcher_crop_top_stage_3", STAGE_3_TOP_KEY).upload(
                 ModelIds.getBlockSubModelId(ModBlocks.ACIDIC_PITCHER_CROP, "_top_stage_3"),
-                new TextureMap().put(TextureKey.TOP, top3).put(TextureKey.SIDE, side),
+                new TextureMap().put(STAGE_3_TOP_KEY, top3),
                 generator.modelCollector);
 
-        createPitcherBottomModel("pitcher_crop_bottom_stage_4").upload(
+        // Stage 4 Bottom & Top
+        createPitcherStageModel("pitcher_crop_bottom_stage_4", STAGE_4_BOTTOM_KEY, PITCHER_BOTTOM_KEY, PITCHER_TOP_KEY, PITCHER_SIDE_KEY).upload(
                 ModelIds.getBlockSubModelId(ModBlocks.ACIDIC_PITCHER_CROP, "_bottom_stage_4"),
-                new TextureMap().put(TextureKey.BOTTOM, bottom4).put(TextureKey.TOP, topBase).put(TextureKey.SIDE, side),
+                new TextureMap()
+                        .put(STAGE_4_BOTTOM_KEY, bottom4)
+                        .put(PITCHER_BOTTOM_KEY, bottomBase)
+                        .put(PITCHER_TOP_KEY, topBase)
+                        .put(PITCHER_SIDE_KEY, sideBase),
                 generator.modelCollector);
 
-        createPitcherTopModel("pitcher_crop_top_stage_4").upload(
+        createPitcherStageModel("pitcher_crop_top_stage_4", STAGE_4_TOP_KEY).upload(
                 ModelIds.getBlockSubModelId(ModBlocks.ACIDIC_PITCHER_CROP, "_top_stage_4"),
-                new TextureMap().put(TextureKey.TOP, top4).put(TextureKey.SIDE, side),
+                new TextureMap().put(STAGE_4_TOP_KEY, top4),
                 generator.modelCollector);
 
         // Mature 2-block-tall Acidic Pitcher flower
-        createPitcherBottomModel("pitcher_plant_bottom").upload(
+        createPitcherStageModel("pitcher_plant_bottom", TextureKey.BOTTOM, PITCHER_BOTTOM_KEY, PITCHER_TOP_KEY, PITCHER_SIDE_KEY).upload(
                 ModelIds.getBlockSubModelId(ModBlocks.ACIDIC_PITCHER, "_bottom"),
-                new TextureMap().put(TextureKey.BOTTOM, bottom4).put(TextureKey.TOP, topBase).put(TextureKey.SIDE, side),
+                new TextureMap()
+                        .put(TextureKey.BOTTOM, bottom4)
+                        .put(PITCHER_BOTTOM_KEY, bottomBase)
+                        .put(PITCHER_TOP_KEY, topBase)
+                        .put(PITCHER_SIDE_KEY, sideBase),
                 generator.modelCollector);
 
-        createPitcherTopModel("pitcher_plant_top").upload(
+        createPitcherStageModel("pitcher_plant_top", TextureKey.TOP).upload(
                 ModelIds.getBlockSubModelId(ModBlocks.ACIDIC_PITCHER, "_top"),
-                new TextureMap().put(TextureKey.TOP, top4).put(TextureKey.SIDE, side),
+                new TextureMap().put(TextureKey.TOP, top4),
                 generator.modelCollector);
+    }
+
+
+    private static Model createPitcherCropStageModel(String parent) {
+        return new Model(Optional.of(new Identifier("minecraft", "block/" + parent)), Optional.empty(),
+                TextureKey.CROP);
     }
 
     private void registerCustomMushroomBlock(BlockStateModelGenerator generator, Block block, Identifier outsideTexture, Identifier insideTexture) {
@@ -984,6 +1032,7 @@ public class ModModelProvider extends FabricModelProvider {
         itemModelGenerator.register(ModItems.TURQITE_BRACERS, Models.GENERATED);
         itemModelGenerator.register(ModItems.VAMPYRITE_BRACERS, Models.GENERATED);
         itemModelGenerator.register(ModItems.SOLARIUM_BRACERS, Models.GENERATED);
+        itemModelGenerator.register(ModItems.COPPER_BRACERS, Models.GENERATED);
 
 
         registerHornModel(itemModelGenerator, ModItems.THE_BEHEMOTHS_HORN);

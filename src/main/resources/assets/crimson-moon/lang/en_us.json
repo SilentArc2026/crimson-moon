@@ -101,6 +101,7 @@
   "item.crimson-moon.darksteel_bracers": "Darksteel Bracers",
   "item.crimson-moon.turqite_bracers": "Turqite Bracers",
   "item.crimson-moon.solarium_bracers": "Solarium Bracers",
+  "item.crimson-moon.copper_bracers": "Copper Bracers",
   "item.crimson-moon.darksteel_helmet": "Darksteel Helmet",
   "item.crimson-moon.darksteel_chestplate": "Darksteel Chestplate",
   "item.crimson-moon.darksteel_leggings": "Darksteel Leggings",
@@ -128,6 +129,8 @@
   "painting.crimson-moon.the_wither_storm.author": "MountainSon",
   "painting.crimson-moon.torque_dawg_death.title": "Torque Dawg Death",
   "painting.crimson-moon.torque_dawg_death.author": "MountainSon",
+  "painting.crimson-moon.redhood.title": "Redhood",
+  "painting.crimson-moon.redhood.author": "MountainSon",
 
   "block.crimson-moon.crimsonite_block": "Crimsonite Block",
   "block.crimson-moon.gloomlight": "Gloomlight",

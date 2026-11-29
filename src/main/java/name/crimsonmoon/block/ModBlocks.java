@@ -46,7 +46,7 @@ public class ModBlocks {
     public static final Block Vampyrite_Ore = registerBlock("vampyrite_ore",
             new Block(FabricBlockSettings.copyOf(Blocks.IRON_ORE)));
     public static final Block Budding_Crystalized_Turqite_Block = registerBlock("budding_crystalized_turqite_block",
-            new Block(FabricBlockSettings.copyOf(Blocks.BUDDING_AMETHYST)));
+            new BuddingTurqiteBlock(FabricBlockSettings.copyOf(Blocks.BUDDING_AMETHYST).ticksRandomly()));
     public static final Block Crystalized_Turqite_Block = registerBlock("crystalized_turqite_block",
             new Block(FabricBlockSettings.copyOf(Blocks.AMETHYST_BLOCK)));
     public static final Block Refined_Turqite_Block = registerBlock("refined_turqite_block",
@@ -430,7 +430,7 @@ public class ModBlocks {
     public static final Block POTTED_CHARRED_FUNGUS = registerBlockWithoutBlockItem("potted_charred_fungus",
             new FlowerPotBlock(CHARRED_FUNGUS, FabricBlockSettings.copyOf(Blocks.POTTED_RED_MUSHROOM)));
 
-    public static final Block ACIDIC_PITCHER_CROP = registerBlock("acidic_pitcher_crop",
+    public static final Block ACIDIC_PITCHER_CROP = registerBlockWithoutBlockItem("acidic_pitcher_crop",
             new AcidicPitcherCropBlock(FabricBlockSettings.copyOf(Blocks.PITCHER_CROP)));
     public static final Block ACIDIC_PITCHER = registerBlock("acidic_pitcher",
             new TallFlowerBlock(FabricBlockSettings.copyOf(Blocks.PITCHER_PLANT)));
