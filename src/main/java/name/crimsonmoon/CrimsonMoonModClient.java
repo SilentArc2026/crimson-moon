@@ -10,6 +10,7 @@ import name.crimsonmoon.item.ModItems;
 import name.crimsonmoon.util.ModWoodTypes;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.blockrenderlayer.v1.BlockRenderLayerMap;
+import net.fabricmc.fabric.api.client.model.ModelLoadingRegistry;
 import net.fabricmc.fabric.api.client.rendering.v1.EntityModelLayerRegistry;
 import net.fabricmc.fabric.api.client.rendering.v1.LivingEntityFeatureRendererRegistrationCallback;
 import net.minecraft.client.item.ModelPredicateProviderRegistry;
@@ -20,6 +21,7 @@ import net.minecraft.client.render.block.entity.HangingSignBlockEntityRenderer;
 import net.minecraft.client.render.block.entity.SignBlockEntityRenderer;
 import net.minecraft.client.render.entity.PlayerEntityRenderer;
 import net.minecraft.client.render.entity.model.EntityModelLayer;
+import net.minecraft.client.util.ModelIdentifier;
 import net.minecraft.util.Identifier;
 
 public class CrimsonMoonModClient implements ClientModInitializer {
@@ -117,6 +119,7 @@ public class CrimsonMoonModClient implements ClientModInitializer {
         BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.DARKSTEEL_LANTERN, RenderLayer.getCutout());
         BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.DARKSTEEL_SOUL_LANTERN, RenderLayer.getCutout());
         BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.DARKSTEEL_CHAIN, RenderLayer.getCutout());
+        BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.CHARRED_LILY_PAD, RenderLayer.getCutout());
 
 
         TexturedRenderLayers.SIGN_TYPE_TEXTURES.put(ModWoodTypes.ACIDIC, TexturedRenderLayers.getSignTextureId(ModWoodTypes.ACIDIC));
@@ -133,6 +136,9 @@ public class CrimsonMoonModClient implements ClientModInitializer {
         TerraformBoatClientHelper.registerModelLayers(ModBoats.CHARRED_BOAT_ID, false);
         TerraformBoatClientHelper.registerModelLayers(ModBoats.PALM_BOAT_ID, false);
         TerraformBoatClientHelper.registerModelLayers(ModBoats.WITHERED_PALM_BOAT_ID, false);
+
+        ModelLoadingRegistry.INSTANCE.registerModelProvider((manager, out) -> new ModelIdentifier(CrimsonMoon.MOD_ID, "blood_blade_3d","inventory"));
+        ModelLoadingRegistry.INSTANCE.registerModelProvider((manager, out) -> new ModelIdentifier(CrimsonMoon.MOD_ID, "heavenly_blade_3d","inventory"));
 
         ModelPredicateProviderRegistry.register(
                 ModItems.THE_BEHEMOTHS_HORN,

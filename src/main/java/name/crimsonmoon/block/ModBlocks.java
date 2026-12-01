@@ -450,6 +450,9 @@ public class ModBlocks {
     public static final Block WITHERED_LILY_PAD = registerLilyPad("withered_lily_pad",
             new LilyPadBlock(FabricBlockSettings.copyOf(Blocks.LILY_PAD)));
 
+    public static final Block CHARRED_LILY_PAD = registerLilyPad("charred_lily_pad",
+            new LilyPadBlock(FabricBlockSettings.copyOf(Blocks.LILY_PAD)));
+
     public static final Block CORRUPTED_LILY_PAD = registerLilyPad("corrupted_lily_pad",
             new LilyPadBlock(FabricBlockSettings.copyOf(Blocks.LILY_PAD)));
 

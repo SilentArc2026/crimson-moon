@@ -1,6 +1,3 @@
-Clean up Code Including The ModItemGroups so It is organized on minecraft creative menu
-Learn how to implement Entities and Spawn Eggs
-Implement all above topics
 Make Remaining Items Survival Friendly
 Update Changelog on Drive Periodically
 Get Suggestions from Dev Team + Outsiders
@@ -8,6 +5,7 @@ Bug Test
 Fix Bugs if any
 Push 0.2 ALPHA to public databases
 Start Branch 0.2.1
+Learn how to implement Entities and Spawn Eggs
 Learn how to build and implement Biomes
 Start Natural Generation of Biomes
 Learn how to generate Structures

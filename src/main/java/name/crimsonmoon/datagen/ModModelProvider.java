@@ -353,6 +353,7 @@ public class ModModelProvider extends FabricModelProvider {
 
         registerLilyPad(blockStateModelGenerator, ModBlocks.WITHERED_LILY_PAD);
         registerLilyPad(blockStateModelGenerator, ModBlocks.CORRUPTED_LILY_PAD);
+        registerLilyPad(blockStateModelGenerator, ModBlocks.CHARRED_LILY_PAD);
 
         registerIronBars(blockStateModelGenerator, ModBlocks.DARKSTEEL_BARS);
         registerCustomLantern(blockStateModelGenerator, ModBlocks.DARKSTEEL_LANTERN);
@@ -918,7 +919,6 @@ public class ModModelProvider extends FabricModelProvider {
     public void generateItemModels(ItemModelGenerator itemModelGenerator) {
         itemModelGenerator.register(ModItems.Crimsonite_Ingot, Models.GENERATED);
         itemModelGenerator.register(ModItems.Crimsonite_Plate, Models.GENERATED);
-        itemModelGenerator.register(ModItems.Blood_Blade, Models.HANDHELD);
         itemModelGenerator.register(ModItems.Crimson_Pickaxe, Models.HANDHELD);
         itemModelGenerator.register(ModItems.Crimson_Axe, Models.HANDHELD);
         itemModelGenerator.register(ModItems.Crimson_Shovel, Models.HANDHELD);
@@ -950,7 +950,6 @@ public class ModModelProvider extends FabricModelProvider {
         itemModelGenerator.register(ModItems.TURQITE_AXE, Models.HANDHELD);
         itemModelGenerator.register(ModItems.TURQITE_SHOVEL, Models.HANDHELD);
         itemModelGenerator.register(ModItems.TURQITE_HOE, Models.HANDHELD);
-        itemModelGenerator.register(ModItems.HEAVENLY_BLADE, Models.HANDHELD);
         itemModelGenerator.registerArmor(((ArmorItem) ModItems.CRIMSON_HELMET));
         itemModelGenerator.registerArmor(((ArmorItem) ModItems.CRIMSON_CHESTPLATE));
         itemModelGenerator.registerArmor(((ArmorItem) ModItems.CRIMSON_LEGGINGS));
@@ -1011,6 +1010,7 @@ public class ModModelProvider extends FabricModelProvider {
 
         itemModelGenerator.register(ModBlocks.WITHERED_LILY_PAD.asItem(), Models.GENERATED);
         itemModelGenerator.register(ModBlocks.CORRUPTED_LILY_PAD.asItem(), Models.GENERATED);
+        itemModelGenerator.register(ModBlocks.CHARRED_LILY_PAD.asItem(), Models.GENERATED);
 
         itemModelGenerator.register(ModItems.ACIDIC_LEATHER_HORSE_ARMOR, Models.GENERATED);
         itemModelGenerator.register(ModItems.DARKSTEEL_HORSE_ARMOR, Models.GENERATED);

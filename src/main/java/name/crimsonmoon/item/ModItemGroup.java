@@ -254,6 +254,7 @@ public class ModItemGroup {
                         entries.add(ModBlocks.DEAD_BLOOD_BUSH);
                         entries.add(ModBlocks.CORRUPTED_MOSS_BLOCK);
                         entries.add(ModBlocks.CRIMSON_CACTUS);
+                        entries.add(ModBlocks.CHARRED_LILY_PAD);
                     }).build());
 
     public static final ItemGroup Crimson_Moon_Resources = Registry.register(Registries.ITEM_GROUP,

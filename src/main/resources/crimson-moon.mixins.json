@@ -24,6 +24,9 @@
   "client": [
     "DonkeyEntityRendererMixin",
     "HorseEntityRendererMixin",
+    "ItemRendererAccessor",
+    "ItemRendererMixin",
+    "ModelLoaderMixin",
     "SaddleFeatureRendererMixin",
     "ZombieHorseEntityRendererMixin",
     "client.CreativeInventoryScreenMixin",

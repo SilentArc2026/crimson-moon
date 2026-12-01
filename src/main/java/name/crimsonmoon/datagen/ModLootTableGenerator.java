@@ -179,6 +179,7 @@ public class ModLootTableGenerator extends FabricBlockLootTableProvider {
         addDrop(ModBlocks.FIRE_FLOWER);
         addDrop(ModBlocks.CORRUPTED_LILY_PAD);
         addDrop(ModBlocks.WITHERED_LILY_PAD);
+        addDrop(ModBlocks.CHARRED_LILY_PAD);
         addDropWithSilkTouch(ModBlocks.ACIDIC_MUSHROOM_BLOCK);
         addDropWithSilkTouch(ModBlocks.BLACKENED_MUSHROOM_BLOCK);
         addDropWithSilkTouch(ModBlocks.CORRUPTED_MUSHROOM_BLOCK);

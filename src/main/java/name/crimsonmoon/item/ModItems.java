@@ -4,6 +4,7 @@ import com.terraformersmc.terraform.boat.api.item.TerraformBoatItemHelper;
 import name.crimsonmoon.CrimsonMoon;
 import name.crimsonmoon.block.ModBlocks;
 import name.crimsonmoon.entity.ModBoats;
+import name.crimsonmoon.item.custom.BladeItem;
 import name.crimsonmoon.item.custom.BracerItem;
 import net.fabricmc.fabric.api.item.v1.FabricItemSettings;
 import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroupEntries;
@@ -58,7 +59,7 @@ public class ModItems {
     public static final Item DIAMOND_ROD = registerItem("diamond_rod",
             new Item(new FabricItemSettings()));
     public static final Item Blood_Blade = registerItem("blood_blade",
-            new SwordItem(ModToolMaterial.CRIMSON, 7, 3, new FabricItemSettings().fireproof()));
+            new BladeItem(ModToolMaterial.CRIMSON, 7, 3, new FabricItemSettings().fireproof()));
     public static final Item Crimson_Pickaxe = registerItem("crimson_pickaxe",
             new PickaxeItem(ModToolMaterial.CRIMSON, 2, 1, new FabricItemSettings().fireproof()));
     public static final Item Crimson_Axe = registerItem("crimson_axe",
@@ -154,7 +155,7 @@ public class ModItems {
     public static final Item SOLARIUM_SWORD = registerItem("solarium_sword",
             new SwordItem(ModToolMaterial.SOLARIUM, 9, 3, new FabricItemSettings().fireproof()));
     public static final Item HEAVENLY_BLADE = registerItem("heavenly_blade",
-            new SwordItem(ModToolMaterial.SOLARIUM, 10, 3, new FabricItemSettings().fireproof()));
+            new BladeItem(ModToolMaterial.SOLARIUM, 10, 3, new FabricItemSettings().fireproof()));
 
     public static final Item ACIDIC_SIGN = registerItem("acidic_sign",
             new SignItem(new FabricItemSettings().maxCount(16), ModBlocks.ACIDIC_SIGN, ModBlocks.ACIDIC_WALL_SIGN));
